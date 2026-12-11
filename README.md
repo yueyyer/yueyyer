@@ -1,8 +1,11 @@
-# Yue (`@yueyyer`)
-
-**Embodied AI & Agentic Robotics** · Active Verification · RL Policy Optimization · Multimodal Perception
-
-[2814064745@qq.com](mailto:2814064745@qq.com)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Yue (@yueyyer) — Embodied AI & Agentic Robotics" src="assets/hero-light.svg" width="100%">
+  </picture>
+  <p><a href="mailto:2814064745@qq.com">2814064745@qq.com</a></p>
+</div>
 
 ---
 
@@ -15,7 +18,7 @@ My current work centers on **mechanism-consistent skill reuse** — enabling rob
 hypothesis sets over hidden physical mechanisms, execute low-risk active probes when visually
 identical objects behave differently, and reliably decide when to reuse, probe, or reject a
 policy. Broader interests span **VLA / World-Action Models**, **deployment-time
-self-evolution**, **reinforcement learning policy optimization**, and **multimodal perception**.
+self-evolution**, and **reinforcement learning policy optimization**.
 
 ---
 
@@ -33,11 +36,6 @@ decide when to reuse, probe, or reject a skill.
 RL policy optimization and deployment-time adaptive exploration for embodied agents.
 Investigates how robots can continue improving after deployment without offline fine-tuning
 pipelines.
-
-**Multimodal Sensing & 3D Medical Perception** · `Prior Research · IEEE TIM`<br/>
-`Multimodal` · `SCG/PPG` · `3D Segmentation`<br/>
-Smartphone-based multimodal physiological signal modeling (SCG/PPG) published in *IEEE
-Transactions on Instrumentation and Measurement*; 3D medical image segmentation.
 
 ---
 
@@ -60,7 +58,7 @@ silhouette evaluation — no sklearn, written to understand the mechanics.
 ### Engineering & Stack
 
 - **Simulation & Robotics:** `MuJoCo` · `Embodied AI` · `Active Perception`
-- **ML & Systems:** `PyTorch` · `RL (PPO / Reinforce++)` · `Multimodal / VLM` · `Python` · `C / C++` · `Linux`
+- **ML & Systems:** `PyTorch` · `RL (PPO / Reinforce++)` · `VLA / VLM` · `Python` · `C / C++` · `Linux`
 - **Methodology:** Pre-registered simulation benchmarks, reproducible evaluation pipelines, publication-grade visualization.
 
 ---
